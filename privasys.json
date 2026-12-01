@@ -1,19 +1,19 @@
 {
-    "version": "0.64.1",
+    "version": "0.65.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Privasys/cli/releases/download/v0.64.1/privasys_0.64.1_windows_amd64.zip",
+            "url": "https://github.com/Privasys/cli/releases/download/v0.65.0/privasys_0.65.0_windows_amd64.zip",
             "bin": [
                 "privasys.exe"
             ],
-            "hash": "6c3ecdcdf26fdf4fbfbb52cac401ff9b82279b8bd7e245e74e8e888ce8ccebca"
+            "hash": "6241cef67fe6141ea082ecd98ebbb443d14269e99bf47b181f3c6b2725347c80"
         },
         "arm64": {
-            "url": "https://github.com/Privasys/cli/releases/download/v0.64.1/privasys_0.64.1_windows_arm64.zip",
+            "url": "https://github.com/Privasys/cli/releases/download/v0.65.0/privasys_0.65.0_windows_arm64.zip",
             "bin": [
                 "privasys.exe"
             ],
-            "hash": "c1c750170903ab3afece373380b359280ad853af538c74da9d5f32cbcead6eed"
+            "hash": "e67df7be77d9b78e2bc7e2f88acc5a4c04a30fb4b4d2deb132b49b043fbac836"
         }
     },
     "homepage": "https://privasys.org",
